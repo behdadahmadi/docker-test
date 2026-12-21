@@ -1,0 +1,7 @@
+{
+    "name":"expressjs-docker",
+    "version":"1.0.0",
+    "main":"server.js",
+    "author":"Behdad",
+    "dependencies": {"express":"5.3.0"}
+}
